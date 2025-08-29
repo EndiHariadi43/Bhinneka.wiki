@@ -1,4 +1,3 @@
-Welcome to the Bhinneka wiki!
 # Bhinneka ($BHEK) — Unity in Diversity 🇮🇩
 
 Bhinneka ($BHEK) is a **community-driven meme coin** inspired by the Indonesian national motto **“Bhinneka Tunggal Ika”**, which means *Unity in Diversity*.  
@@ -57,7 +56,7 @@ By carrying Indonesian identity, $BHEK not only promotes memes and fun, but also
 
 ## 🔗 Official Links
 - 🌐 Website: https://bhinneka.infy.uk  
-- 📄 Whitepaper: [Whitepaper PDF](../blob/main/whitepaper.pdf)  
+- 📄 Whitepaper: [View Whitepaper](https://bhinneka.infy.uk/whitepaper.html?lang=en)  
 - 💬 Telegram: [@Bhinneka_coin](https://t.me/bhinneka_coin)  
 - 🐦 Twitter/X: [@Bhinneka_coin](https://x.com/bhinneka_coin)  
 
